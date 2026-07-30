@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIQO — Support</title>
+<style>
+  :root{
+    --ink:#0F0F0E; --paper:#F6F5F0; --volt:#C8FF00;
+    --bg:var(--paper); --surface:#FFFFFF; --text:#0F0F0E;
+    --muted:#6E6E66; --border:#E7E6DF;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --bg:#0F0F0E; --surface:#1B1B18; --text:#F6F5F0;
+           --muted:#9A9A92; --border:#2C2C28; }
+  }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--bg); color:var(--text);
+    font-family:'Space Grotesk',ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap{ padding:64px 20px 96px; }
+  .doc{ max-width:660px; margin:0 auto; }
+  .mark{ display:flex; align-items:center; gap:14px; margin-bottom:40px; }
+  .tile{ width:48px; height:48px; border-radius:12px; background:var(--volt);
+    display:grid; place-items:center; flex:none; }
+  .tile svg{ display:block; }
+  .brand{ font-weight:700; font-size:20px; letter-spacing:.02em; }
+  .brand small{ display:block; font-weight:500; font-size:12px;
+    color:var(--muted); letter-spacing:.14em; text-transform:uppercase; }
+  h1{ font-size:clamp(30px,6vw,42px); font-weight:700; line-height:1.1;
+    letter-spacing:-.02em; margin:0 0 8px; }
+  .updated{ font-family:ui-monospace,Menlo,monospace; font-size:13px;
+    color:var(--muted); margin-bottom:8px; }
+  .lede{ font-size:18px; margin:20px 0 8px; }
+  .rule{ height:1px; background:var(--border); border:0; margin:40px 0; }
+  h2{ font-size:13px; font-weight:700; letter-spacing:.14em;
+    text-transform:uppercase; color:var(--muted); margin:40px 0 14px; }
+  p{ margin:0 0 14px; }
+  a{ color:var(--text); text-decoration:underline;
+    text-decoration-color:var(--volt); text-decoration-thickness:2px;
+    text-underline-offset:3px; }
+  a:hover{ color:var(--muted); }
+  ul{ margin:0 0 14px; padding:0; list-style:none; display:flex;
+    flex-direction:column; gap:12px; }
+  li{ position:relative; padding-left:26px; }
+  li::before{ content:""; position:absolute; left:0; top:9px;
+    width:9px; height:9px; background:var(--volt); border-radius:2px; }
+  .card{ background:var(--surface); border:1px solid var(--border);
+    border-radius:20px; padding:24px 26px; margin:16px 0; }
+  code{ font-family:ui-monospace,Menlo,monospace; font-size:.92em;
+    background:var(--surface); border:1px solid var(--border);
+    padding:2px 7px; border-radius:6px; }
+  footer{ margin-top:48px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <article class="doc">
+    <div class="mark">
+      <span class="tile" aria-hidden="true">
+        <svg width="28" height="33" viewBox="0 0 6 7">
+          <rect x="1" y="1" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="2" y="1" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="3" y="1" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="4" y="1" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="1" y="2" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="4" y="2" width="1" height="1" fill="#F6F5F0"></rect>
+          <rect x="1" y="3" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="2" y="3" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="3" y="3" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="4" y="3" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="1" y="4" width="1" height="1" fill="#0F0F0E"></rect>
+          <rect x="1" y="5" width="1" height="1" fill="#0F0F0E"></rect>
+        </svg>
+      </span>
+      <span class="brand">PIQO<small>Link to QR</small></span>
+    </div>
+
+    <h1>Support</h1>
+    <p class="lede">Need help with PIQO, or have a question, bug report,
+    or feature request? Reach out — a real person reads every message.</p>
+
+    <div class="card">
+      <h2 style="margin-top:0">Contact</h2>
+      <p style="margin:0">
+        <a href="mailto:furkanalpgunay41@gmail.com">furkanalpgunay41@gmail.com</a>
+      </p>
+    </div>
+
+    <hr class="rule">
+
+    <h2>Common questions</h2>
+    <ul>
+      <li><b>How do I make a QR code?</b> Paste or type a link on the first
+      tab and tap the QR button. If a short ad is available you can watch it
+      to skip the wait — either way, your QR code is generated for free.</li>
+      <li><b>Where are my QR codes saved?</b> Every code you generate is kept
+      in the History tab, on your device only. Tap any entry to reopen it —
+      reopening never shows an ad.</li>
+      <li><b>How do I delete my history?</b> Swipe an entry away in the
+      History tab, or uninstall the app to clear everything at once.</li>
+      <li><b>Does PIQO work offline?</b> Yes — generating, saving and sharing
+      QR codes all work without an internet connection.</li>
+      <li><b>Does PIQO collect my data?</b> No accounts, no backend — see the
+      <a href="https://emirhankaplan.github.io/piqo-privacy/">Privacy
+      Policy</a> for the full details on advertising data.</li>
+    </ul>
+
+    <footer>© 2026 PIQO · zenSoftware</footer>
+  </article>
+</div>
+</body>
+</html>
